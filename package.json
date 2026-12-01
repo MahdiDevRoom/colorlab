@@ -1,0 +1,20 @@
+{
+  "name": "colorlab",
+  "version": "1.0.0",
+  "author": "MahdiDevRoom",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "private": true,
+  "scripts": {
+    "watch": "tsc -w",
+    "dev": "node --watch=dist test",
+    "test": "node test",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
